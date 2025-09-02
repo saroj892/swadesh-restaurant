@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100%;
+    margin-top: 150px; ;
+    padding: 50px 0px;
+    display: flex;
+    background-color:  rgb(33, 32, 32);
+    color: white;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 30px;
+    
+    
+}
+.left{
+    width:33%;
+    padding-left: 5px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact a{
+  color: aqua;
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+p{
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+    font-weight: 300;
+    font-size: larger;
+
+}
+.mid{
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.mid p{
+    padding-left: 10px;
+}
+.icons{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    
+
+}
+.icons a{
+    font-size: 40px;
+    text-decoration: none;
+    color: aqua;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-right: 80px;
+    
+}
+
+.bottom{
+    
+    width: 100%;
+    padding-bottom: 20px;
+    display: flex;
+    background-color:  rgb(33, 32, 32);
+    color: white !important;
+    justify-content: space-around;
+}
+.hours {
+  margin-left: 10px;
+  font-weight: 400;
+  color: #f0f0f0; 
+}
+
+
+@media (max-width: 768px){
+    .main{
+    flex-direction: column;
+    align-items: center;
+    height: fit-content;
+    gap: 40px;
+    text-align: center;
+    overflow-x: hidden;
+    
+    }
+    
+  .left, .mid, .right {
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    align-items: center;
+  }
+    .left h1,.mid h1,.right h1 {
+    justify-content: center;
+   
+ 
+}
+    
+  .contact p,.mid p,.right p {
+    justify-content: center;
+    text-align: center; 
+    margin-left: 0;
+     color: white;
+  }
+    .icons {
+    justify-content: center;
+    color: aqua;
+  }
+  
+  .bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 0;
+  }
+}

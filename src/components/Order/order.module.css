@@ -1,0 +1,223 @@
+body {
+  background-color: #fffaf0;
+  margin: 0; 
+  padding: 0;
+}
+
+/* Main Order Page */
+.orderPage {
+  padding: 40px;
+  max-width: 800px;
+  margin: 40px auto 40px auto; /* 100px top margin to avoid sticky navbar overlap */
+  background: #fef3c7;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Header */
+.orderPage h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: black;
+}
+
+/* Empty State */
+.empty {
+  text-align: center;
+  font-size: 18px;
+  color: black;
+}
+
+/* Order List */
+.orderList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Each Item */
+.orderItem {
+  position: relative;
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background-color: #fefce8;
+  border-radius: 15px;
+  align-items: flex-start;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
+
+/* Image */
+.img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+/* Details */
+.details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #444;
+  min-width: 180px;
+}
+
+.itemTop {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Cancel Button */
+.cancelBtn {
+  align-self: flex-end;
+  background-color: #d9f99d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.cancelBtn:hover {
+  background-color: #bef264;
+}
+
+/* Total + Buy Section */
+.totalBox {
+  margin-top: 25px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+  flex-wrap: wrap;
+}
+
+/* Buy Button */
+.buyBtn {
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  min-width: 200px;
+  box-shadow: 0 4px 10px rgba(40, 167, 69, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.buyBtn:hover {
+  background-color: #218838;
+  box-shadow: 0 6px 14px rgba(33, 136, 56, 0.6);
+}
+
+/* Status Badge */
+.orderedBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Confirmation Message */
+.confirmationMessage {
+  text-align: center;
+  color: #28a745;
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* 🔁 Responsive Design */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .orderPage {
+    padding: 30px 20px;
+    width: 90%;
+  }
+
+  .orderItem {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .cancelBtn {
+    align-self: center;
+    margin-top: 12px;
+  }
+
+  .details {
+    align-items: center;
+  }
+
+  .totalBox {
+    justify-content: center;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .buyBtn {
+    font-size: 16px;
+    min-width: 180px;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .orderPage {
+    padding: 20px 15px;
+    width: 95%;
+  }
+
+  .img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .orderItem {
+    padding: 12px;
+  }
+
+  .cancelBtn {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .buyBtn {
+    font-size: 15px;
+    min-width: 100%;
+    padding: 10px;
+  }
+
+  .confirmationMessage {
+    font-size: 16px;
+  }
+}

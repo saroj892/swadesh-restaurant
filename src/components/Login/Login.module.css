@@ -1,0 +1,107 @@
+.loginContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('/Images/Restaurant.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.loginBox {
+  background: #fed7aa;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.restaurantTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f8b500;
+  margin-bottom: 0.2em;
+  letter-spacing: 1px;
+}
+
+.restaurantSubtitle {
+  font-size: 1.1rem;
+  color: #888;
+  margin-bottom: 1.5em;
+  font-style: italic;
+  display: flex;
+  justify-content: center;
+}
+
+.loginForm input {
+  width: 100%;
+  padding: 0.75em;
+  margin-bottom: 1em;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fafafa;
+  transition: border 0.2s;
+}
+
+.loginForm input:focus {
+  border: 1.5px solid #f8b500;
+  outline: none;
+}
+
+.loginForm button {
+  width: 100%;
+  padding: 0.75em;
+  background: #5bf514;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5em; 
+}
+
+.loginForm button:hover {
+  background: #d7bc09;
+}
+
+.errorMessage {
+  color: #d32f2f;
+  margin-bottom: 1em;
+  font-size: 0.95rem;
+  text-align: left; 
+}
+
+/* New styles for the toggle functionality */
+.toggleForm {
+  margin-top: 1.5em;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.toggleForm span {
+  color: #f5183c;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.toggleForm span:hover {
+  color: #dbdf0a;
+}
+
+
+@media (max-width: 500px) {
+  .loginBox {
+    padding: 1.5rem 1rem;
+    max-width: 95vw;
+  }
+  .restaurantTitle {
+    font-size: 1.4rem;
+  }
+}

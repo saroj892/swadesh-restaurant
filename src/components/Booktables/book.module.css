@@ -1,0 +1,140 @@
+.bookingContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background-image: url('/Images/Restaurant.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.bookingBox {
+  background: #fed7aa;
+  padding: 2.5rem 2.5rem;
+  border-radius: 40px;
+  box-shadow: 0 4px 20px rgba(221, 25, 25, 0.15);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  z-index: 1;
+  position: relative;
+}
+
+.title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  font-weight: normal;
+  color: #171414;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.bookingForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.inputField {
+  width: 100%;
+  padding: 1em 1.2em;
+  border: 1.5px solid #d315ad8d;
+  border-radius: 55px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fefefe;
+  box-sizing: border-box;
+}
+
+.inputField::placeholder {
+  color: #0e0f0e;
+}
+
+.inputField:focus {
+  border-color: #e0b131;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(248, 181, 0, 0.2);
+}
+
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.selectWrapper select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;charset=UTF-8,%3Csvg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12"%3E%3Cpath fill="%23888" d="M6 9l4-4H2z"/%3E%3C/svg%3E');
+  background-repeat: no-repeat;
+  background-position: right 1em center;
+  padding-right: 2.5em;
+}
+
+.selectWrapper select::-ms-expand {
+  display: none;
+}
+
+.dateInputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.dateInputWrapper input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(50%) sepia(100%) saturate(200%) hue-rotate(360deg) brightness(100%) contrast(100%);
+  opacity: 0.7;
+  transform: scale(1.2);
+}
+
+.errorMessage {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border: 1px solid #d32f2f;
+  padding: 0.75em 1em;
+  border-radius: 8px;
+  margin-top: 0.5em;
+  text-align: left;
+  font-size: 0.9em;
+}
+
+.bookNowButton {
+  background-color: #2eda14;
+  color: #fff;
+  padding: 1em 2em;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 1.5em;
+  letter-spacing: 0.5px;
+}
+
+.bookNowButton:hover {
+  background-color: #cbab0e;
+}
+
+@media (max-width: 600px) {
+  .bookingBox {
+    padding: 1.5rem 1.5rem;
+    margin: 10px;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .bookNowButton {
+    font-size: 1rem;
+    padding: 0.8em 1.5em;
+  }
+
+  .inputField {
+    padding: 0.8em 1em;
+  }
+}
